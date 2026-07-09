@@ -26,3 +26,53 @@ body {
     padding-top: 130px;
 }
 
+.main {
+    position: relative;
+}
+
+.left > div, .right > div {
+
+    margin: 20px 0 ;
+    border-bottom: 1px solid #e4bb97;
+    padding-bottom: 60px ;
+    height: 100px;
+    overflow-y: auto;
+}
+
+.main div > h2 {
+    font-size: 28px;
+    font-weight: 700;
+    background-color: rgb(55 40 4 / 0.26);
+    text-align: center;
+    text-transform: uppercase;
+
+}
+.main div > p {
+    font-weight: 500;
+    color: #3c2d03;
+    padding: 0 5px;
+    text-align: justify;
+    text-indent: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.main div > a {
+
+    color: rgb(250 3 3 / 0.45);
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.left, .right {
+    width: 49%;
+    position: absolute;
+    top: 0;
+}
+.right {
+    right: 0;
+}
+.left {
+    left: 0;
+}
