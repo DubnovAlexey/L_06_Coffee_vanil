@@ -22,8 +22,6 @@ body {
     font-size: 100px;
     font-family: "Covered By Your Grace", cursive;
     color: rgb(39 26 3);
-    text-align: center;
-    padding-top: 130px;
 }
 
 .main {
@@ -40,31 +38,28 @@ body {
 }
 
 .main div > h2 {
+    font-family: 'Raleway', sans-serif;
     font-size: 28px;
     font-weight: 700;
     background-color: rgb(55 40 4 / 0.26);
-    text-align: center;
-    text-transform: uppercase;
-
 }
 .main div > p {
+    font-family: 'Raleway', sans-serif;
     font-weight: 500;
+    font-size: 1.25em;
     color: #3c2d03;
-    padding: 0 5px;
-    text-align: justify;
     text-indent: 32px;
     letter-spacing: 2px;
-    margin-bottom: 15px;
     line-height: 1.5;
 }
-.main div > a {
+/*.main div > a {*/
 
-    color: rgb(250 3 3 / 0.45);
-    text-decoration: none;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-}
+/*    color: rgb(250 3 3 / 0.45);*/
+/*    text-decoration: none;*/
+/*    font-weight: 600;*/
+/*    text-transform: uppercase;*/
+/*    letter-spacing: 2px;*/
+/*}*/
 .left, .right {
     width: 49%;
     position: absolute;
