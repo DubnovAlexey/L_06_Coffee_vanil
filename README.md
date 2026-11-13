@@ -1,6 +1,8 @@
+<!--suppress MarkdownUnresolvedFileReference -->
+
 # Coffee layout exercises
 
-[English](#english) · [Русский](#russian) · [עברית](#hebrew)
+[English](#english) · [Русский](#russian) · [עברית](#hebrew) · [Español](#spanish) · [Français](#french)
 
 <a name="english"></a>
 
@@ -102,3 +104,69 @@ These are proposals, not currently implemented features.
 - יכולות: דף השוואה המסביר את ההבדל בין בוררים ושיטות מיקום.
 
 </div>
+
+---
+
+<a name="spanish"></a>
+
+## Español
+
+**Maquetas cafeteras de práctica**
+
+Ejercicios de HTML y CSS: regiones cafeteras, selectores y posicionamiento. El `index.html` de la raíz abre la página principal; no hace falta compilar.
+
+- `src/index.html` — tabla de seis regiones adaptada al móvil.
+- `src/index1.html` — ejercicio alternativo a dos columnas.
+- `src/indexSelector.html` — ejemplos de selectores.
+- `src/indexPosition.html` — bloques posicionados que se superponen.
+
+Abra `index.html` en el navegador o inicie un servidor HTTP estático desde la carpeta. Los ejemplos de práctica se conservan. Las imágenes son locales; para Google Fonts hay fuentes del sistema de reserva.
+
+### Recorrido rápido
+
+Empiece por la tabla principal de cafés y luego abra la maqueta alternativa y los ejemplos de selectores de la lista. Compare el móvil y una pantalla grande; los solapamientos de bloques del ejercicio de posicionamiento son intencionados.
+
+Siga el paso de la raíz a `src/index.html` y compare los archivos de `css/`. Es un conjunto de ejercicios de maquetación, no una tienda ni una aplicación con lógica en JavaScript.
+
+Los enlaces de idioma de arriba cambian la documentación; no traducen la interfaz de la demo.
+
+### Plan de desarrollo
+
+Son propuestas, no funciones ya implementadas.
+
+- Visual: añadir un índice compacto con vistas previas de los ejercicios y títulos uniformes, conservando lo propio de cada lección.
+- Ingeniería: revisar el HTML, la navegación con teclado y las rutas de recursos de todas las páginas de entrada; antes de publicar, contrastar los datos sobre el café con las fuentes.
+- Funciones: una página de comparación que explique qué cambian los distintos selectores y modos de posicionamiento.
+
+---
+
+<a name="french"></a>
+
+## Français
+
+**Maquettes d'exercice sur le café**
+
+Exercices de HTML et CSS : régions caféières, sélecteurs et positionnement. Le `index.html` à la racine ouvre la page principale ; aucune compilation n'est nécessaire.
+
+- `src/index.html` — tableau de six régions adapté au téléphone.
+- `src/index1.html` — exercice alternatif sur deux colonnes.
+- `src/indexSelector.html` — exemples de sélecteurs.
+- `src/indexPosition.html` — blocs positionnés qui se chevauchent.
+
+Ouvrez `index.html` dans le navigateur ou lancez un serveur HTTP statique depuis le dossier. Les exemples d'exercice sont conservés. Les images sont locales ; des polices système prennent le relais de Google Fonts.
+
+### Visite rapide
+
+Commencez par le tableau principal des cafés, puis ouvrez la maquette alternative et les exemples de sélecteurs listés ci-dessus. Comparez le téléphone et un grand écran ; les chevauchements de blocs dans l'exercice de positionnement sont voulus.
+
+Suivez le passage de la racine à `src/index.html` et comparez les fichiers de `css/`. C'est un recueil d'exercices de mise en page, pas une boutique ni une application avec une logique JavaScript.
+
+Les liens de langue ci-dessus changent la documentation ; ils ne traduisent pas l'interface de la démo.
+
+### Pistes d'évolution
+
+Ce sont des propositions, pas des fonctions déjà réalisées.
+
+- Visuel : ajouter un sommaire compact avec aperçus des exercices et des titres homogènes, en gardant les particularités de chaque leçon.
+- Ingénierie : vérifier le HTML, la navigation au clavier et les chemins des ressources de toutes les pages d'entrée ; avant publication, recouper les informations sur le café avec les sources.
+- Fonctions : une page de comparaison qui explique ce que changent les différents sélecteurs et modes de positionnement.
